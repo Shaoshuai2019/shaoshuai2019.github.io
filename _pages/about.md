@@ -131,7 +131,7 @@ I am a postdoctoral researcher in the Department of Mathematics at RWTH Aachen U
    International Journal of Control,  99 (2026), pp. 1545–1560. 
 
    <span class="pn">[23]</span>**Shaoshuai Chu**, Pingyao Feng, Vadim A. Kolotilov, Alexander Kurganov<sup>*</sup> and Vladimir V. Ostapenko  
-   [Novel Adaptive Methods for Hyperbolic Conservation Laws Based on New Quasi-Linear Seventh- and Ninth-Order Schemes](./files/Chu-Feng-Kolotilov-Kurganov-Ostapenko-New.pdf)  
+   [Novel Adaptive Methods for Hyperbolic Conservation Laws Based on New Quasi-Linear Seventh- and Ninth-Order Schemes](./files/Chu-Feng-Kolotilov-Kurganov-Ostapenko_79.pdf)  
    Computational Methods in Applied Mathematics, 26 (2026), pp. 825-842.
 
    <span class="pn">[22]</span>Amelie Porfetye, Zhuyan Tang<sup>*</sup>, **Shaoshuai Chu**, Christiane Helzel and Mária Lukáčová-Medviďová  
