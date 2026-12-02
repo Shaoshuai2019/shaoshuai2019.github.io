@@ -132,7 +132,7 @@ I am a postdoctoral researcher in the Department of Mathematics at RWTH Aachen U
 
    <span class="pn">[23]</span>**Shaoshuai Chu**, Pingyao Feng, Vadim A. Kolotilov, Alexander Kurganov<sup>*</sup> and Vladimir V. Ostapenko  
    [Novel Adaptive Methods for Hyperbolic Conservation Laws Based on New Quasi-Linear Seventh- and Ninth-Order Schemes](./files/Chu-Feng-Kolotilov-Kurganov-Ostapenko-New.pdf)  
-   To  appear in Computational Methods in Applied Mathematics.
+   Computational Methods in Applied Mathematics, 26 (2026), pp. 825-842.
 
    <span class="pn">[22]</span>Amelie Porfetye, Zhuyan Tang<sup>*</sup>, **Shaoshuai Chu**, Christiane Helzel and Mária Lukáčová-Medviďová  
    [New Fully Discrete Active Flux Methods with Truly Multi-Dimensional Evolution Operators and WENO Reconstruction](./files/Porfetye_Tang_Chu_Helzel_Lukacova.pdf)  
