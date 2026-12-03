@@ -232,9 +232,9 @@ I am a postdoctoral researcher in the Department of Mathematics at RWTH Aachen U
 </h2>
 
 
-<div class="hp-row"><span class="hp-when">2019—2023</span><div>PhD in Computational Mathematics,<br>Department of Mathematics, Southern University of Science and Technology, Shenzhen, China</div></div>
-<div class="hp-row"><span class="hp-when">2017—2019</span><div>MS in Computational Mathematics,<br>School of Mathematics, Harbin Institute of Technology, Harbin, China<br>Department of Mathematics, Southern University of Science and Technology, Shenzhen, China</div></div>
-<div class="hp-row"><span class="hp-when">2013—2017</span><div>BS in Information and Computing Science,<br>School of Mathematics and Statistics, Beijing Institute of Technology, Beijing, China</div></div>
+<div class="hp-row"><span class="hp-when">2019—2023</span><div>PhD in Computational Mathematics,<br>Southern University of Science and Technology, Shenzhen, China</div></div>
+<div class="hp-row"><span class="hp-when">2017—2019</span><div>MS in Computational Mathematics,<br>Harbin Institute of Technology, Harbin, China<br>Southern University of Science and Technology, Shenzhen, China</div></div>
+<div class="hp-row"><span class="hp-when">2013—2017</span><div>BS in Information and Computing Science,<br>Beijing Institute of Technology, Beijing, China</div></div>
 
 <!---
 ## <font face="Times New Roman">Teaching Assistant Experience</font> 
