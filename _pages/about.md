@@ -275,3 +275,5 @@ I am a postdoctoral researcher in the Department of Mathematics at RWTH Aachen U
 
 &nbsp;
 &nbsp;
+
+<script id="hp-autonum">/* Auto-number publications: in each list the top entry gets the highest number, the bottom one [1] */document.querySelectorAll(".pubs").forEach(function (box) { var labels = box.querySelectorAll(".pn"); labels.forEach(function (el, i) { el.textContent = "[" + (labels.length - i) + "]"; });});</script>

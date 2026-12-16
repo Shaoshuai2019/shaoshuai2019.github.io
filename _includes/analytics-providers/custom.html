@@ -3,7 +3,7 @@
 <script data-goatcounter="https://{{ site.analytics.goatcounter }}.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 <script>
-  // Count clicks on PDF links (papers) as GoatCounter events
+  /* Count clicks on PDF links (papers) as GoatCounter events */
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href$=".pdf"]');
     if (!a || !window.goatcounter || !window.goatcounter.count) return;
