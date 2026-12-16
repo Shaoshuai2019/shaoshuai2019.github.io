@@ -68,17 +68,17 @@ I am a postdoctoral researcher in the Department of Mathematics at RWTH Aachen U
 
 <div class="pubs" markdown="1">
 
-   <span class="pn">[5]</span>**Shaoshuai Chu**<sup>*</sup> and Michael Herty  
+   <span class="pn">[4]</span>**Shaoshuai Chu**<sup>*</sup> and Michael Herty  
    [Numerical Realization of an Entropy-Based Selection Principle in the Example of Kelvin-Helmholtz Instability](./files/Chu_Herty_KH.pdf) <!--  to SIAM Journal on Scientific Computing.---> 
 
-   <span class="pn">[4]</span>**Shaoshuai Chu**, Michael Herty and Alexander Kurganov<sup>*</sup>  
+   <span class="pn">[3]</span>**Shaoshuai Chu**, Michael Herty and Alexander Kurganov<sup>*</sup>  
    [Entropy-Based Local Characteristic Decomposition](./files/Chu_Herty_Kurganov_LCD.pdf) <!--  to Journal of Scientific Computing.---> 
 
 
-   <span class="pn">[3]</span>**Shaoshuai Chu**, Igor Kliakhandler and Alexander Kurganov<sup>*</sup>  
+   <span class="pn">[2]</span>**Shaoshuai Chu**, Igor Kliakhandler and Alexander Kurganov<sup>*</sup>  
    [Adaptive Artificial Anti-Diffusion Methods for Hyperbolic Systems of Conservation Laws](./files/Chu_Kliakhandler_Kurganov_New.pdf) <!--  to Journal of Computational Physics.---> 
 
-   <span class="pn">[2]</span>**Shaoshuai Chu**, Alexander Kurganov, Mária Lukáčová-Medviďová and Mingye Na<sup>*</sup>  
+   <span class="pn">[1]</span>**Shaoshuai Chu**, Alexander Kurganov, Mária Lukáčová-Medviďová and Mingye Na<sup>*</sup>  
    [A Locally Divergence-Free Local Characteristic Decomposition Based   Path-Conservative Central-Upwind Scheme for Ideal Magnetohydrodynamics](./files/Chu_Kurganov_Lukacova_Na_Arxiv.pdf) <!--  to Numerical Methods for Partial Differential Equations.--->
 
 </div>
@@ -95,7 +95,7 @@ I am a postdoctoral researcher in the Department of Mathematics at RWTH Aachen U
 
 <div class="pubs" markdown="1">
 
-   <span class="pn">[1]</span>**Shaoshuai Chu**, Alexander Kurganov, Mingye Na<sup>*</sup>, Baoshan Wang and Ruixiao Xin  
+   <span class="pn">[32]</span>**Shaoshuai Chu**, Alexander Kurganov, Mingye Na<sup>*</sup>, Baoshan Wang and Ruixiao Xin  
    [Local Characteristic Decomposition of Equilibrium Variables for Hyperbolic Systems of Balance Laws](./files/Chu-Kurganov-Na-Wang-Xin.pdf)  
    To appear in Applied Numerical Mathematics.
 
