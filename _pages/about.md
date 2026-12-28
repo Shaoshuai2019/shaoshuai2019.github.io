@@ -95,17 +95,17 @@ I am a postdoctoral researcher in the Department of Mathematics at RWTH Aachen U
 
 <div class="pubs" markdown="1">
 
-   <span class="pn">[32]</span>**Shaoshuai Chu**, Alexander Kurganov, Mingye Na<sup>*</sup>, Baoshan Wang and Ruixiao Xin  
-   [Local Characteristic Decomposition of Equilibrium Variables for Hyperbolic Systems of Balance Laws](./files/Chu-Kurganov-Na-Wang-Xin.pdf)  
-   Applied Numerical Mathematics, 233 (2027), pp. 167-191.
-
-   <span class="pn">[31]</span>**Shaoshuai Chu**, Michael Herty, Alexander Kurganov, Mária Lukáčová-Medviďová<sup>*</sup> and Changsheng Yu  
+   <span class="pn">[32]</span>**Shaoshuai Chu**, Michael Herty, Alexander Kurganov, Mária Lukáčová-Medviďová<sup>*</sup> and Changsheng Yu  
    [Numerical Study of Dissipative Weak Solutions for the Euler Equations of Gas Dynamics](./files/Chu_Herty_Kurganov_Lukacova_Yu.pdf)  
    To appear in Pure and Applied Functional Analysis (special issue for Prof. Eitan Tadmor's 70th birthday).
 
-   <span class="pn">[30]</span>**Shaoshuai Chu**, Michael Herty and Alexander Kurganov<sup>*</sup>  
+   <span class="pn">[31]</span>**Shaoshuai Chu**, Michael Herty and Alexander Kurganov<sup>*</sup>  
    [New Scheme Adaption Strategy for Hyperbolic Conservation Laws](./files/Chu-Herty-Kurganov-Adaptive.pdf)  
    To appear in Spectral and High-Order Methods for Partial Differential Equations ICOSAHOM 2025.
+
+   <span class="pn">[30]</span>**Shaoshuai Chu**, Alexander Kurganov, Mingye Na<sup>*</sup>, Baoshan Wang and Ruixiao Xin  
+   [Local Characteristic Decomposition of Equilibrium Variables for Hyperbolic Systems of Balance Laws](./files/Chu-Kurganov-Na-Wang-Xin.pdf)  
+   Applied Numerical Mathematics, 233 (2027), pp. 167-191.
 
    <span class="pn">[29]</span>**Shaoshuai Chu**<sup>*</sup> and Michael Herty  
    [High-Order Schemes for Hyperbolic Conservation Laws Using Young Measures](./files/Chu_Herty_YM.pdf)  
