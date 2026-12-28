@@ -97,7 +97,7 @@ I am a postdoctoral researcher in the Department of Mathematics at RWTH Aachen U
 
    <span class="pn">[32]</span>**Shaoshuai Chu**, Alexander Kurganov, Mingye Na<sup>*</sup>, Baoshan Wang and Ruixiao Xin  
    [Local Characteristic Decomposition of Equilibrium Variables for Hyperbolic Systems of Balance Laws](./files/Chu-Kurganov-Na-Wang-Xin.pdf)  
-   To appear in Applied Numerical Mathematics.
+   Applied Numerical Mathematics, 233 (2027), pp. 167-191.
 
    <span class="pn">[31]</span>**Shaoshuai Chu**, Michael Herty, Alexander Kurganov, Mária Lukáčová-Medviďová<sup>*</sup> and Changsheng Yu  
    [Numerical Study of Dissipative Weak Solutions for the Euler Equations of Gas Dynamics](./files/Chu_Herty_Kurganov_Lukacova_Yu.pdf)  
